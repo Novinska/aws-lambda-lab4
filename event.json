@@ -1,0 +1,24 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.6",
+      "eventSource": "aws:s3",
+      "awsRegion": "eu-north-1",
+      "eventTime": "2026-11-25T20:05:24.413Z",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "bucket": {
+          "name": "lab4-ingest-bucket",
+          "arn": "arn:aws:s3:::lab4-ingest-bucket"
+        },
+        "object": {
+          "key": "incoming/data.json",
+          "size": 105,
+          "eTag": "1c11f394e8a05a07d8202e4f310a08d8",
+          "sequencer": "006B073F845FFF4F6D"
+        }
+      }
+    }
+  ]
+}
